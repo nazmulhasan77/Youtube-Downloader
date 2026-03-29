@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Downloader</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>YouTube Downloader</h1>
+            <p>Download videos and audio from YouTube</p>
+        </div>
+
+        <div class="main-content">
+            <div class="input-section">
+                <input
+                    type="text"
+                    id="urlInput"
+                    placeholder="Enter YouTube URL..."
+                    class="url-input"
+                >
+                <button id="infoBtn" class="btn btn-info">Get Info</button>
+            </div>
+
+            <div id="videoInfo" class="video-info hidden">
+                <div class="info-card">
+                    <img id="thumbnail" src="" alt="Thumbnail" class="thumbnail">
+                    <div class="info-details">
+                        <h3 id="title">Title</h3>
+                        <p id="uploader"></p>
+                        <p id="duration"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="download-options">
+                <label class="checkbox-group">
+                    <input type="checkbox" id="audioOnly">
+                    <span>Download Audio Only (MP3)</span>
+                </label>
+            </div>
+
+            <button id="downloadBtn" class="btn btn-primary btn-large">Download</button>
+
+            <div id="status" class="status"></div>
+            <div id="progress" class="progress hidden">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <p id="progressText">Downloading...</p>
+            </div>
+        </div>
+
+        <div class="downloads-section">
+            <h2>Downloads</h2>
+            <button id="refreshBtn" class="btn btn-secondary">Refresh</button>
+            <button id="clearBtn" class="btn btn-danger">Clear All</button>
+            <div id="downloadsList" class="downloads-list"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
